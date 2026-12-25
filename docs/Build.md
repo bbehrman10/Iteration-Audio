@@ -1,5 +1,7 @@
 # Build and test
 
+For the signed VST3 installer notarized by Apple, [install from iteration.wtf](https://iteration.wtf/install/). The commands below are for developers building their own copies from source.
+
 Use macOS 13 or later with Xcode command line tools, the macOS SDK, Git, CMake 3.25 or newer, Ninja and Python 3.9 or newer. Run these commands from the repository root in a logged-in graphical session. The tests instantiate real Cocoa editors. The first build fetches pinned SDK revisions over the network. Build products are signed locally.
 
 ## Make one installer

@@ -1,8 +1,10 @@
 # Tape Bloom
 
-Iteration · Version 1.2.0 · macOS 13 or later
+Iteration · Plug-in version 1.2.0 · VST3 · macOS 13 or later
 
-Open **dist/Tape Bloom.app** or search **Tape Bloom** in Live’s Plug-Ins browser. Group by Vendor to see Iteration.
+The [Mac installer](https://iteration.wtf/install/) is signed with Developer ID and notarized by Apple. Choose **Customize** to install just **Tape Bloom**.
+
+In Ableton Live, search **Plug-Ins** for **Tape Bloom**. Group by vendor to see **Iteration**.
 
 ![Tape Bloom](Documentation/Editor.png)
 
@@ -20,6 +22,8 @@ Each colored switch bypasses its section. Tone and Width shape the overall resul
 The plug-in reports approximately 8 ms of delay to the host for pitch movement on either side of the dry sound. The standalone bounce removes that delay. Turn Follow off only for a continuous noise bed.
 
 ## Standalone player
+
+The [source build](#build-from-source) includes a standalone player.
 
 Press Space to play or pause. The square stops and rewinds. Click the waveform to cue, or hold Shift to snap to a beat. The clip name opens three demo loops. Use Command-O, the folder icon or a file drop to try your own audio. The tempo control changes the effect clock. The source keeps its original speed. Check the estimate for unlabeled files.
 
@@ -48,7 +52,9 @@ Drag knobs up and down. Hold Shift for fine changes. Click a number to type a va
 11  After Midnight
 ```
 
-## Project
+## Build from source
+
+The commands below create local development builds, including `dist/Tape Bloom.app`. Apple notarization is a separate [release step](../../docs/Release.md#sign-and-verify).
 
 This independent project builds for Apple silicon and Intel. Use Xcode tools, Git, CMake 3.25 or later and Ninja. Python 3 packs both noise recordings into the binary. The build script checks pinned SDK revisions, produces both architectures, signs the products locally, runs Steinberg’s validator and tests the finished bundles in a local host.
 
@@ -58,9 +64,9 @@ Scripts/smoke.sh
 Scripts/check-memory.sh
 ```
 
-The build stays inside this folder. Run `Scripts/install-plugin.sh` to install or update the VST3 under `~/Library/Audio/Plug-Ins/VST3/Iteration/`. The installer checks the product identifier and saves any earlier version it replaces under .build. Reload Live when convenient after updating an active plug-in. The optional AUv2 bundle in **dist/Tape Bloom.component** is tested locally. The installer leaves it in dist to avoid duplicate entries.
+The build stays inside this folder. Run `Scripts/install-plugin.sh` to install or update the VST3 under `~/Library/Audio/Plug-Ins/VST3/Iteration/`. The script checks the product identifier and saves any earlier version it replaces under `.build`. Reload Live when convenient after updating an active plug-in. The optional AUv2 bundle in **dist/Tape Bloom.component** is tested locally. The script leaves it in `dist` to avoid duplicate entries.
 
-These are local builds without Developer ID signing or Apple notarization. SDK licenses accompany the plug-ins. The examples use original Sound recordings. Audio processing stays local. The reader handles mono and stereo files supported by macOS at 8–384 kHz, up to about 67 million frames per file.
+SDK licenses accompany the plug-ins. The examples use original Sound recordings. Audio processing stays local. The reader handles mono and stereo files supported by macOS at 8–384 kHz, up to about 67 million frames per file.
 
 ## Offline rendering
 

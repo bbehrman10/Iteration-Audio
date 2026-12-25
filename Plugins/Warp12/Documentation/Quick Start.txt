@@ -1,10 +1,13 @@
 WARP 12     /     Iteration     /     macOS
 
-Try a four-bar build
+Install the VST3 on Mac
 
-    Open Warp 12.app. Click CLIMB and press B. Listen for the kick
-    when the dial hits 0% again. For a faster build, press ⌘2,
-    select IGNITION and press B. The Listen folder has three renders.
+    Get the installer at https://iteration.wtf/install/
+    It is signed with Developer ID and notarized by Apple.
+    Choose Customize to install just Warp 12 on macOS 13 or later.
+
+    The installer puts Warp 12.vst3 in this folder.
+    ~/Library/Audio/Plug-Ins/VST3/Iteration/
 
 In your DAW
 
@@ -17,7 +20,17 @@ In your DAW
     or ROTOR for a rhythmic cut. Double-click the dial to reset it.
     Hold Shift for fine changes or click the number to type a value.
 
-In the player
+Standalone player and Audio Unit (source builds)
+
+    Building from source also produces Warp 12.app and an Audio Unit.
+    The development ZIP from Scripts/package.sh contains locally
+    signed builds. Apple notarization is a separate release step.
+    The local install script puts Warp 12.component in this folder.
+    ~/Library/Audio/Plug-Ins/Components/
+
+    Open Warp 12.app. Click CLIMB and press B. Listen for the kick
+    when the dial hits 0% again. For a faster build, press ⌘2,
+    select IGNITION and press B. The Listen folder has three renders.
 
     Drag in a file. Check BPM and choose a build length in 4/4 bars.
     Press ⌘D to enter the drop time. For example, type 1:30.250 to
@@ -30,19 +43,6 @@ In the player
     Whole file preserves the audio outside the selected build.
     The other options export just the build, include a dry bar,
     or hold the current setting. Save to a new file.
-
-Plug-in locations
-
-    Already installed on this Mac? You can use the installed copies.
-    If installing manually, place each bundle in its matching folder.
-    Use Finder's Go to Folder shortcut ⇧⌘G to enter these paths.
-
-    Warp 12.vst3        ~/Library/Audio/Plug-Ins/VST3/
-    Warp 12.component   ~/Library/Audio/Plug-Ins/Components/
-
-    Reopen your DAW or rescan its plug-ins. The app works on its own.
-    These universal Mac builds target macOS 13 or later. They use
-    local ad-hoc signatures and have no Apple notarization.
 
 Version 1.2.1 groups Warp 12 under Iteration. Saved modes and automation work as before.
 The two demos were made with Sound and loop at 128 and 174 BPM.

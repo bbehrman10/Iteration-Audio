@@ -1,8 +1,12 @@
 # Kick Loom
 
-Iteration · Version 1.2.0 · macOS 13 or later
+Iteration · Plug-in version 1.2.0 · VST3 · macOS 13 or later
 
-Open **dist/Kick Loom.app** or find **Kick Loom** under Iteration in Live’s Plug-Ins browser. Kick Loom is a one-shot designer. For a playable MIDI kit, drag the finished WAV into Simpler or a Drum Rack pad.
+The [Mac installer](https://iteration.wtf/install/) is signed with Developer ID and notarized by Apple. Choose **Customize** to install just **Kick Loom**.
+
+In Ableton Live, search **Plug-Ins** for **Kick Loom**. Group by vendor to see **Iteration**.
+
+Kick Loom is a one-shot designer. For a playable MIDI kit, drag the finished WAV into Simpler or a Drum Rack pad.
 
 ![Kick Loom editor](Documentation/Editor.png)
 
@@ -14,7 +18,7 @@ Open **dist/Kick Loom.app** or find **Kick Loom** under Iteration in Live’s Pl
 4. Set **Note** by ear against your bass, or click **Match** to adopt the estimated note and cent offset. The left readout describes the source. The right readout shows the new tail. The detector looks for a steady low tone in the body of the hit. With very short, noisy or layered sounds the estimate can be unreliable. Below 52% confidence, Match leaves your tuning alone.
 5. Choose **Full kick** and drag **Drag WAV to Live** to a pad or audio track. **Save WAV** lets you pick a location. The exported file is a single stereo 32-bit float WAV at the source sample rate, even if you just auditioned four beats.
 
-The VST3 normally passes the track through unchanged. Preview temporarily replaces the sound at the plug-in output. The host needs to be processing the track for preview. Use the standalone app to design sounds away from the set.
+The VST3 normally passes the track through unchanged. Preview temporarily replaces the sound at the plug-in output. The host needs to be processing the track for preview. The [source build](#build-from-source) includes a standalone app for designing sounds away from the set.
 
 ## Shape the layers
 
@@ -44,7 +48,9 @@ Click the preset name to open the list, load a patch or save one. Use the arrows
 | 05 | Long Eight | 11 | Pure Sine |
 | 06 | Round Analog | 12 | Short Pocket |
 
-## Project
+## Build from source
+
+The commands below create local development builds, including `dist/Kick Loom.app`. Apple notarization is a separate [release step](../../docs/Release.md#sign-and-verify).
 
 This independent project builds a universal Apple silicon and Intel VST3 and app. Use the Xcode command line tools, Git, Ninja and CMake 3.25 or later. The scripts check the pinned SDK revision, sign the products locally, validate the plug-in and run the engine and host tests.
 
@@ -55,7 +61,7 @@ Scripts/check-memory.sh
 Scripts/install-plugin.sh
 ```
 
-Install places the VST3 in `~/Library/Audio/Plug-Ins/VST3/Iteration/` and backs up a previous build of this product under .build. These local builds have no Developer ID signature or notarization. SDK license files accompany the bundles. The starter kick is synthesized locally. The two recorded demos use original Sound recordings.
+`Scripts/install-plugin.sh` places the local VST3 in `~/Library/Audio/Plug-Ins/VST3/Iteration/` and backs up a previous build of this product under `.build`. SDK license files accompany the bundles. The starter kick is synthesized locally. The two recorded demos use original Sound recordings.
 
 The offline renderer accepts a file or --studio, an unused WAV destination, zero-based preset, target Hz, start time in seconds, mode and BPM. Use auto for the preset pitch or first onset. Modes are full, click, body, source and four.
 
