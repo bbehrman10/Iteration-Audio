@@ -2,7 +2,7 @@
 
 A one-knob build-up effect for macOS. Pick a mode, raise **Build** over the phrase, then return it to **0%** on the downbeat. The dry signal comes back on that sample. The delay, pitch and reverb buffers clear so a previous build cannot spill into the next one.
 
-Warp 12 combines filtering, pitch movement, echo and reverb in twelve modes. Each mode follows a single Build control. Version 1.2.0 updates the panel and preserves mode order, audio and automation in existing sessions.
+Warp 12 combines filtering, pitch movement, echo and reverb in twelve modes. Each mode follows a single Build control. Version 1.2.1 groups Warp 12 under Iteration and preserves mode order, audio and automation in existing sessions.
 
 ![Warp 12 in the third bar of a Climb build](Documentation/Warp12.png)
 
@@ -20,7 +20,7 @@ After building, run `Scripts/examples.sh` with FFmpeg installed to render WAV an
 
 ## Use it in a session
 
-1. Search your effects for **Warp 12** under **Flight Deck**. Insert the VST3 or Audio Unit on a drum group, music bus or master. Leave some headroom before it.
+1. Search your effects for **Warp 12** under **Iteration**. Insert the VST3 or Audio Unit on a drum group, music bus or master. Leave some headroom before it.
 2. Start with **HORIZON** on a full mix or **CLIMB** on a synth group. Play the loudest part and check how it sounds around 30% and 75%.
 3. Draw a ramp on **Build** from 0% at the start to your chosen peak just before the drop. Place the next point at 0% on the drop. For a gentler transition, taper to zero over the last few milliseconds. A hard cut in a sustained waveform can click.
 4. Move the effect before your final limiter if you are using one. The level follower aims to maintain loudness through the sweep. Its soft peak control leaves the dry signal untouched.
@@ -73,7 +73,7 @@ The build targets macOS 13 or later and contains Apple silicon and Intel code. T
 
 | Format | User plug-in location |
 | --- | --- |
-| VST3 | `~/Library/Audio/Plug-Ins/VST3/Warp 12.vst3` |
+| VST3 | `~/Library/Audio/Plug-Ins/VST3/Iteration/Warp 12.vst3` |
 | Audio Unit v2 | `~/Library/Audio/Plug-Ins/Components/Warp 12.component` |
 
 On another local build, run `Scripts/install-plugin.sh` to install both formats. It checks signatures, protects unrelated bundles, and saves earlier Warp 12 builds under `.build/install-*/previous`. To uninstall, close your DAW and move just the two Warp 12 bundles out of those folders.

@@ -27,7 +27,7 @@ def exercise(base):
     rows=catalog(DATA+[item],None)
     for key in ['id','cid','name','project']:
         invalid(DATA+[dict(item,**{key:DATA[0][key]})])
-    for key,bad in [('folder','../'),('project','../Escape'),('image','/tmp/Pic.png'),('cid','xyz'),
+    for key,bad in [('vendor','Other'),('folder',''),('folder','../'),('project','../Escape'),('image','/tmp/Pic.png'),('cid','xyz'),
                     ('description','<script>'),('version','1.0'),('name','')]:
         invalid(DATA+[dict(item,**{key:bad})])
     check(relative(item)==Path('Library/Audio/Plug-Ins/VST3/Iteration/Example Future.vst3'),'Bad location')

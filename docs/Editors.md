@@ -6,7 +6,7 @@ Open a name for the full guide. The offline gallery is available in the source f
 
 ## [Warp 12](../Plugins/Warp12/README.md)
 
-One knob for filter sweeps, echoes and a clean drop. Appears under Flight Deck. Try **Climb**.
+One knob for filter sweeps, echoes and a clean drop. Try **Climb**.
 
 ![Warp 12 editor](../Plugins/Warp12/Documentation/Warp12.png)
 

@@ -20,7 +20,7 @@ Build a transition, tune a one-shot or turn a word into a reverse reverb swell. 
 
 | Plug-in | What it does | First preset |
 | --- | --- | --- |
-| [Warp 12](Plugins/Warp12/README.md) | One knob for filter sweeps, echoes and a clean drop. Appears under Flight Deck. | Climb |
+| [Warp 12](Plugins/Warp12/README.md) | One knob for filter sweeps, echoes and a clean drop. | Climb |
 | [Kick Loom](Plugins/KickLoom/README.md) | Keep the attack of a kick and tune a new tail. Export the result as a WAV. | House Knock |
 | [Curve Pilot](Plugins/CurvePilot/README.md) | Draw synchronized volume, filter, pan and stutter curves. | Sixteenth Roll |
 | [Echo Relay](Plugins/EchoRelay/README.md) | Pitch, accelerate and capture your own delay throws. | Stairway Throw |

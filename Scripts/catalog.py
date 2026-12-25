@@ -32,6 +32,7 @@ def catalog(rows, root=ROOT):
             value=item.get(field,'')
             check(field in item and isinstance(value,str) and value.strip()==value and re.fullmatch(pattern, value),
                   'Invalid '+field+' for '+str(item.get('project')))
+        check(item['vendor']=='Iteration' and item['folder']=='Iteration', 'Every VST3 must be grouped under Iteration')
         if root is not None:
             p=root/'Plugins'/item['project']
             check(p.is_dir() and not p.is_symlink(), 'Project directory missing '+str(p))

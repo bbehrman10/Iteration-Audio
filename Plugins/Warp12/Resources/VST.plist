@@ -7,8 +7,8 @@
     <key>CFBundleExecutable</key><string>Warp 12</string>
     <key>CFBundleIdentifier</key><string>local.flightdeck.warp12.vst3</string>
     <key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
-    <key>CFBundleShortVersionString</key><string>1.2.0</string>
-    <key>CFBundleVersion</key><string>1.2.0</string>
+    <key>CFBundleShortVersionString</key><string>1.2.1</string>
+    <key>CFBundleVersion</key><string>1.2.1</string>
     <key>CFBundlePackageType</key><string>BNDL</string>
     <key>CFBundleSignature</key><string>Vst3</string>
     <key>NSHighResolutionCapable</key><true/>

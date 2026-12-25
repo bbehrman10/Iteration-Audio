@@ -271,8 +271,8 @@ IPlugView* Effect::createView(FIDString name) {
 }
 } // namespace
 
-BEGIN_FACTORY("Flight Deck","","",PFactoryInfo::kUnicode)
+BEGIN_FACTORY("Iteration","","",PFactoryInfo::kUnicode)
 DEF_CLASS2(INLINE_UID(0xA3802CE1,0x7F4A4D35,0xB41150E8,0x76025812),
            PClassInfo::kManyInstances,kVstAudioEffectClass,"Warp 12",0,
-           "Fx|Delay|Reverb|Modulation","1.2.0",kVstVersionString,Effect::make)
+           "Fx|Delay|Reverb|Modulation","1.2.1",kVstVersionString,Effect::make)
 END_FACTORY

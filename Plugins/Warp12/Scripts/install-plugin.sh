@@ -3,10 +3,10 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 base="$HOME/Library/Audio/Plug-Ins"
-mkdir -p "$base/VST3" "$base/Components" .build
+mkdir -p "$base/VST3/Iteration" "$base/Components" .build
 stage="$(mktemp -d .build/install-XXXXXXXX)"
 sourceNames=("Warp 12.vst3" "Warp 12.component")
-targets=("VST3" "Components")
+targets=("VST3/Iteration" "Components")
 ids=("local.flightdeck.warp12.vst3" "local.flightdeck.warp12.au")
 for i in 0 1; do
     name="${sourceNames[$i]}"
@@ -42,3 +42,14 @@ for i in 0 1; do
     codesign --verify --strict "$dest"
     echo "Installed $dest"
 done
+
+# Retire only a matching older Warp build outside this collection.
+legacy="$base/VST3/Warp 12.vst3"
+if [[ -d "$legacy" && ! -L "$legacy" ]] &&
+   [[ "$(plutil -extract CFBundleIdentifier raw "$legacy/Contents/Info.plist" 2>/dev/null || true)" == "local.flightdeck.warp12.vst3" ]] &&
+   grep -q 'A3802CE17F4A4D35B41150E876025812' "$legacy/Contents/Resources/moduleinfo.json" &&
+   codesign --verify --strict "$legacy"; then
+    mkdir -p "$stage/legacy"
+    mv "$legacy" "$stage/legacy/"
+    echo "Previous Warp 12 backed up in $stage/legacy"
+fi

@@ -23,7 +23,7 @@ mkdir -p "$snapshots"
 id=A3802CE17F4A4D35B41150E876025812
 "$build/View" "$snapshots/${id}_snapshot.png" .61 0 1
 "$build/View" "$snapshots/${id}_snapshot_2.0x.png" .61 0 2
-"$tools/moduleinfotool" -create -version 1.2.0 -path "$bundle" -output "$bundle/Contents/Resources/moduleinfo.json"
+"$tools/moduleinfotool" -create -version 1.2.1 -path "$bundle" -output "$bundle/Contents/Resources/moduleinfo.json"
 codesign --force --sign - "$bundle"
 codesign --verify --verbose --strict "$bundle"
 codesign --verify --verbose --strict "dist/Warp 12.component"

@@ -11,7 +11,7 @@ Use a VST3 host on **macOS 13 or later**, on Apple silicon or Intel. Installatio
 1. Save your current song and quit the apps that use your plug-ins.
 2. Open **Iteration-Mac.pkg** in Finder. Click **Continue**. To install only some effects, choose **Customize** and leave the ones you want checked.
 3. Finish installation. Reopen your music app and give it time to scan the new files.
-4. In **Ableton Live**, open **Plug-Ins** and type a name such as **Reverse Lift**. Look under **Iteration** when grouping by vendor. **Warp 12** is listed under **Flight Deck** for compatibility.
+4. In **Ableton Live**, open **Plug-Ins** and type a name such as **Reverse Lift**. Look under **Iteration** when grouping by vendor.
 
 You can run the installer again to add effects. Deselecting a previously installed plug-in leaves it in place. Keep a copy of older builds outside your scanned folders if you expect to roll back.
 
@@ -29,8 +29,7 @@ Quit your music apps. In Finder, press **Shift-Command-G**, paste `~/Library/Aud
 
 | Plug-in | Where to look |
 | --- | --- |
-| Warp 12 | `Warp 12.vst3` in this folder |
-| Other Iteration effects | `Iteration/`, one `.vst3` per effect |
+| All Iteration effects | `Iteration/`, one `.vst3` per effect |
 
 Move just the plug-ins you want to remove to a folder outside the VST3 tree. Restart your host. Saved projects need their plug-ins to play back as before. Keep any WAVs or presets used in projects.
 

@@ -110,7 +110,7 @@ void audioUnit(NSString* component,NSString* folder) {
     assert(core);
     auto* f=CFBundleGetFunctionPointerForName(core,CFSTR("W12EffectFactory"));
     assert(f);
-    auto ac=AudioComponentRegister(&desc,CFSTR("Flight Deck: Warp 12"),65537,
+    auto ac=AudioComponentRegister(&desc,CFSTR("Iteration: Warp 12"),66049,
         reinterpret_cast<AudioComponentFactoryFunction>(f));
     assert(ac);
     AudioUnit unit=nullptr;

@@ -1,4 +1,4 @@
-WARP 12     /     Flight Deck     /     macOS
+WARP 12     /     Iteration     /     macOS
 
 Try a four-bar build
 
@@ -8,7 +8,7 @@ Try a four-bar build
 
 In your DAW
 
-    Find Warp 12 under Flight Deck in the plug-in browser. Load one
+    Find Warp 12 under Iteration in the plug-in browser. Load one
     instance on a group or bus. Select a mode, then automate Build
     from 0% up through the phrase. Set it to exactly 0% on the drop.
     The plug-in follows the host tempo and clears the tails at zero.
@@ -44,5 +44,5 @@ Plug-in locations
     These universal Mac builds target macOS 13 or later. They use
     local ad-hoc signatures and have no Apple notarization.
 
-Version 1.2.0 updates the panel. Saved modes and automation work as before.
+Version 1.2.1 groups Warp 12 under Iteration. Saved modes and automation work as before.
 The two demos were made with Sound and loop at 128 and 174 BPM.
