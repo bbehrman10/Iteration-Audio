@@ -2,6 +2,20 @@
 
 Use macOS 13 or later with Xcode command line tools, the macOS SDK, Git, CMake 3.25 or newer, Ninja and Python 3.9 or newer. Run these commands from the repository root in a logged-in graphical session. The tests instantiate real Cocoa editors. The first build fetches pinned SDK revisions over the network. Build products are signed locally.
 
+## Make one installer
+
+Use an empty working directory for the initial clone. If you already have a checkout, run the last line from its root. The optional `--reveal` flag shows the finished file in Finder.
+
+```sh
+git clone --depth 1 https://github.com/bbehrman10/Iteration-Audio.git
+cd Iteration-Audio
+Scripts/make-installer.sh --reveal
+```
+
+The script checks the catalog, builds the plug-ins, runs their tests and verifies the installation choices. It leaves your installed plug-ins alone. Save your session and quit your music apps, then open **out/local/Iteration-Mac.pkg**. Choose **Customize** to install only some effects. This locally built package is unsigned and intended for your own Mac. [Find your plug-ins in Live](Install.md).
+
+If the build tools are missing, use `xcode-select --install` to request Apple's command line tools. If you already use Homebrew, `brew install cmake ninja` supplies CMake and Ninja. You can also install them from [CMake](https://cmake.org/download/) and [Ninja](https://ninja-build.org/). The first build takes longer because it downloads the SDKs.
+
 ## Start with one device
 
 ```sh

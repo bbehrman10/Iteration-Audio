@@ -4,11 +4,11 @@ Free VST3 plug-ins for **macOS 13 and later**. Apple silicon and Intel. No accou
 
 <!-- release:start -->
 
-**[Build the plug-ins on your Mac](docs/Build.md)** · The code is available now. The signed Mac installer is still in preparation.
+**[Build the Mac installer](docs/Build.md)** · Choose all the plug-ins or just the ones you want. The signed download is in preparation.
 
 <!-- release:end -->
 
-[See the editors](docs/Editors.md) · [Install, rescan or uninstall](docs/Install.md) · [How to add a plug-in](docs/Adding.md)
+[Listen to the demos](https://iteration.wtf/audio/) · [See the editors](docs/Editors.md) · [Install, rescan or uninstall](docs/Install.md) · [How to add a plug-in](docs/Adding.md)
 
 Build a transition, tune a one-shot or turn a word into a reverse reverb swell. Choose a plug-in below for its guide. Each one works independently.
 

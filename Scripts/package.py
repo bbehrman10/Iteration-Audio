@@ -27,7 +27,10 @@ def bundle_data(bundle):
         if file.is_file():
             name=file.relative_to(bundle).as_posix()
             check(re.fullmatch(r'Contents/(Info\.plist|MacOS/[^/]+|_CodeSignature/CodeResources|Resources/(Snapshots/[A-F0-9]{32}_snapshot(_2\.0x)?\.png|moduleinfo\.json|vst3sdk\.txt|Horizon\.png))',name), "Unexpected file "+name)
-            files[name]=digest(file)
+            content=file.read_bytes()
+            check(not re.search(rb'/(?:Users|Volumes|private/tmp|var/folders)/|-----BEGIN (?:[A-Z ]+ )?PRIVATE KEY-----|(?:github_pat|ghp)_[A-Za-z0-9_]{20,}',content),
+                  'Local path or credential marker in '+name)
+            files[name]=hashlib.sha256(content).hexdigest()
     return files
 
 def validate(bundle,item,developer=False):

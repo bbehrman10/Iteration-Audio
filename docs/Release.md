@@ -23,13 +23,20 @@ The packaging script signs copies of the VST3s with hardened runtime and a times
 
 Use [Apple’s notarization process](https://developer.apple.com/documentation/security/notarizing-macos-software-before-distribution) with an authorized account for the final signed package. Wait for acceptance, staple the ticket and validate it. After stapling, regenerate the checksum because the package bytes have changed.
 
+Submit the signed package using an authorized Keychain profile. The following command sends the package to Apple. Check the result for **Accepted** before continuing.
+
 ```sh
-cd out/signed
-xcrun stapler validate Iteration-Mac.pkg
-spctl --assess --type install --verbose=4 Iteration-Mac.pkg
-shasum -a 256 Iteration-Mac.pkg > SHA256SUMS.txt
-shasum -a 256 -c SHA256SUMS.txt
+xcrun notarytool submit out/signed/Iteration-Mac.pkg --keychain-profile "$NOTARY_PROFILE" --wait
 ```
+
+Staple the ticket and verify the release from the repository root.
+
+```sh
+xcrun stapler staple out/signed/Iteration-Mac.pkg
+python3 Scripts/verify-release.py --write-checksum
+```
+
+This checks the Developer ID Installer signature, the attached ticket, Gatekeeper and the install choices before writing the final checksum. To verify a download, place both release files in the same folder and run `python3 Scripts/verify-release.py path/to/Iteration-Mac.pkg` without the write option.
 
 Download and test the stapled file on another Mac with normal security settings. Check a clean install, a selected subset, an upgrade and an uninstall. Verify both architectures on appropriate hardware. Check Ableton Live can find the devices and reopen a saved set.
 

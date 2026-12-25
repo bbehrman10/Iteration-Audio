@@ -4,7 +4,9 @@ Use a VST3 host on **macOS 13 or later**, on Apple silicon or Intel. Installatio
 
 ## Install from source
 
-Follow the [build instructions](Build.md) to build one or more devices. Quit your music apps. To install a plug-in you built locally, run its install script from the repository root. For example, `Plugins/ReverseLift/Scripts/install-plugin.sh` installs Reverse Lift. The script keeps any previous version of this bundle in the project’s `.build` folder. The Warp 12 script also installs its Audio Unit.
+[Build the Mac installer](Build.md#make-one-installer) to get one package with a choice of effects. Follow steps 1–4 below with that local package. For audio examples, [listen to the plug-ins](https://iteration.wtf/audio/).
+
+If you prefer to build a single project, quit your music apps and run its install script from the repository root after building. For example, `Plugins/ReverseLift/Scripts/install-plugin.sh` installs Reverse Lift. The script keeps any previous version of this bundle in the project’s `.build` folder. The Warp 12 script also installs its Audio Unit.
 
 ## Using the installer once released
 
