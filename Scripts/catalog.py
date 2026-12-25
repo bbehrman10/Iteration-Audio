@@ -85,7 +85,7 @@ def readme(source, rows, link=DOWNLOAD):
     if link:
         action='**[Download for Mac · '+NAME+']('+link+')**'
     else:
-        action='**[Build the Mac installer](docs/Build.md)** · Choose all the plug-ins or just the ones you want. The signed download is in preparation.'
+        action='**Mac download pending.** One installer will let you choose all the plug-ins or just the ones you want. [How installation works](docs/Install.md)'
     return insert(insert(source,'catalog',body),'release',action)
 
 def editors(rows):

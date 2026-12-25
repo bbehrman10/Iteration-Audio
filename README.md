@@ -4,11 +4,11 @@ Free VST3 plug-ins for **macOS 13 and later**. Apple silicon and Intel. No accou
 
 <!-- release:start -->
 
-**[Build the Mac installer](docs/Build.md)** · Choose all the plug-ins or just the ones you want. The signed download is in preparation.
+**Mac download pending.** One installer will let you choose all the plug-ins or just the ones you want. [How installation works](docs/Install.md)
 
 <!-- release:end -->
 
-[Listen to the demos](https://iteration.wtf/audio/) · [See the editors](docs/Editors.md) · [Install, rescan or uninstall](docs/Install.md) · [How to add a plug-in](docs/Adding.md)
+[Listen to the demos](https://iteration.wtf/audio/) · [See the editors](docs/Editors.md) · [Rescan or uninstall](docs/Install.md#find-or-remove-a-plug-in)
 
 Build a transition, tune a one-shot or turn a word into a reverse reverb swell. Choose a plug-in below for its guide. Each one works independently.
 
@@ -37,7 +37,7 @@ Build a transition, tune a one-shot or turn a word into a reverse reverb swell. 
 - **Curve Pilot** can repeat the end of a phrase. Try Sixteenth Roll for the last beat of a bar and automate the effect back to dry on the next beat.
 - **Warp 12** runs a transition from one dial. Pick Climb, raise Build over four bars and return it to zero on the downbeat.
 
-## Build or extend the collection
+## For developers
 
 Each folder under [Plugins](Plugins) is a self-contained project with its own engine, native interface, tests and guide. One [catalog](packaging/instruments.json) supplies the table above, editor gallery, build list and macOS installer choices.
 

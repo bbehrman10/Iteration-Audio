@@ -2,15 +2,9 @@
 
 Use a VST3 host on **macOS 13 or later**, on Apple silicon or Intel. Installation is for your Mac user account. The effects run offline. The VST3 installer includes the plug-ins only. Standalone apps and optional Audio Units are available to build from source.
 
-## Install from source
+## One installer for the collection
 
-[Build the Mac installer](Build.md#make-one-installer) to get one package with a choice of effects. Follow steps 1–4 below with that local package. For audio examples, [listen to the plug-ins](https://iteration.wtf/audio/).
-
-If you prefer to build a single project, quit your music apps and run its install script from the repository root after building. For example, `Plugins/ReverseLift/Scripts/install-plugin.sh` installs Reverse Lift. The script keeps any previous version of this bundle in the project’s `.build` folder. The Warp 12 script also installs its Audio Unit.
-
-## Using the installer once released
-
-On the [repository home page](../README.md), look for **Download for Mac** or open **Releases → Assets** and choose **Iteration-Mac.pkg**. The automatic source ZIP contains code for developers. If there is no installer asset yet, the release is still in preparation.
+**The Mac download is pending signing and notarization.** Once available, the download button on [Iteration Audio](https://iteration.wtf/install/) will give you **Iteration-Mac.pkg**. The GitHub source archive is for developers. [Listen to all ten effects](https://iteration.wtf/audio/) in your browser.
 
 1. Save your current song and quit the apps that use your plug-ins.
 2. Open **Iteration-Mac.pkg** in Finder. Click **Continue**. To install only some effects, choose **Customize** and leave the ones you want checked.
