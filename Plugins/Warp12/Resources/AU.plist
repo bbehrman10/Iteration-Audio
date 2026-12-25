@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "https://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+    <key>CFBundleDevelopmentRegion</key><string>en</string>
+    <key>CFBundleName</key><string>Warp 12</string>
+    <key>CFBundleDisplayName</key><string>Warp 12</string>
+    <key>CFBundleExecutable</key><string>Warp 12</string>
+    <key>CFBundleIdentifier</key><string>local.flightdeck.warp12.au</string>
+    <key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+    <key>CFBundleShortVersionString</key><string>1.2.0</string>
+    <key>CFBundleVersion</key><string>1.2.0</string>
+    <key>CFBundlePackageType</key><string>BNDL</string>
+    <key>CFBundleSignature</key><string>WbFx</string>
+    <key>NSHighResolutionCapable</key><true/>
+    <key>LSMinimumSystemVersion</key><string>13.0</string>
+    <key>AudioComponents</key><array><dict>
+        <key>description</key><string>Warp 12 Build-Up Processor</string>
+        <key>name</key><string>Flight Deck: Warp 12</string>
+        <key>type</key><string>aufx</string>
+        <key>subtype</key><string>Wb12</string>
+        <key>manufacturer</key><string>Fldk</string>
+        <key>factoryFunction</key><string>W12EffectFactory</string>
+        <key>version</key><integer>66048</integer>
+        <key>sandboxSafe</key><true/>
+        <key>tags</key><array><string>Effects</string><string>Delay</string><string>Reverb</string></array>
+    </dict></array>
+</dict></plist>

@@ -1,0 +1,48 @@
+WARP 12     /     Flight Deck     /     macOS
+
+Try a four-bar build
+
+    Open Warp 12.app. Click CLIMB and press B. Listen for the kick
+    when the dial hits 0% again. For a faster build, press ⌘2,
+    select IGNITION and press B. The Listen folder has three renders.
+
+In your DAW
+
+    Find Warp 12 under Flight Deck in the plug-in browser. Load one
+    instance on a group or bus. Select a mode, then automate Build
+    from 0% up through the phrase. Set it to exactly 0% on the drop.
+    The plug-in follows the host tempo and clears the tails at zero.
+
+    Try HORIZON for space, FLYBY for moving echoes, JETWASH for flanging
+    or ROTOR for a rhythmic cut. Double-click the dial to reset it.
+    Hold Shift for fine changes or click the number to type a value.
+
+In the player
+
+    Drag in a file. Check BPM and choose a build length in 4/4 bars.
+    Press ⌘D to enter the drop time. For example, type 1:30.250 to
+    land on a drop 90.25 seconds into the track. Press B to preview.
+
+    Space       Play or pause             ⌘O    Open audio
+    B           Auto Build or drop now    ⌘K    Set build start
+    ⌘1 / ⌘2     Change demo               ⌘E    Export WAV
+
+    Whole file preserves the audio outside the selected build.
+    The other options export just the build, include a dry bar,
+    or hold the current setting. Save to a new file.
+
+Plug-in locations
+
+    Already installed on this Mac? You can use the installed copies.
+    If installing manually, place each bundle in its matching folder.
+    Use Finder's Go to Folder shortcut ⇧⌘G to enter these paths.
+
+    Warp 12.vst3        ~/Library/Audio/Plug-Ins/VST3/
+    Warp 12.component   ~/Library/Audio/Plug-Ins/Components/
+
+    Reopen your DAW or rescan its plug-ins. The app works on its own.
+    These universal Mac builds target macOS 13 or later. They use
+    local ad-hoc signatures and have no Apple notarization.
+
+Version 1.2.0 updates the panel. Saved modes and automation work as before.
+The two demos were made with Sound and loop at 128 and 174 BPM.

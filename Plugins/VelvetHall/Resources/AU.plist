@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "https://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+    <key>CFBundleDevelopmentRegion</key><string>en</string>
+    <key>CFBundleName</key><string>Velvet Hall</string>
+    <key>CFBundleDisplayName</key><string>Velvet Hall</string>
+    <key>CFBundleExecutable</key><string>Velvet Hall</string>
+    <key>CFBundleIdentifier</key><string>local.iteration.velvethall.au</string>
+    <key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+    <key>CFBundleShortVersionString</key><string>1.2.0</string>
+    <key>CFBundleVersion</key><string>1.2.0</string>
+    <key>CFBundlePackageType</key><string>BNDL</string>
+    <key>CFBundleSignature</key><string>Vh86</string>
+    <key>NSHighResolutionCapable</key><true/>
+    <key>LSMinimumSystemVersion</key><string>13.0</string>
+    <key>AudioComponents</key><array><dict>
+        <key>description</key><string>Velvet Hall Modulated reverb</string>
+        <key>name</key><string>Iteration: Velvet Hall</string>
+        <key>type</key><string>aufx</string>
+        <key>subtype</key><string>Vh86</string>
+        <key>manufacturer</key><string>Itrn</string>
+        <key>factoryFunction</key><string>VelvetHallEffectFactory</string>
+        <key>version</key><integer>66048</integer>
+        <key>sandboxSafe</key><true/>
+        <key>tags</key><array><string>Effects</string><string>Modulated reverb</string></array>
+    </dict></array>
+</dict></plist>

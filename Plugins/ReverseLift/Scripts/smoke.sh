@@ -1,0 +1,17 @@
+#!/bin/bash
+set -euo pipefail
+cd "$(dirname "$0")/.."
+build=.build/release
+mkdir -p .build/qa
+ctest --test-dir "$build" --output-on-failure
+for f in "dist/Reverse Lift.vst3" "dist/Reverse Lift.app"; do
+    codesign --verify --strict "$f"
+    arches="$(lipo -archs "$f/Contents/MacOS/Reverse Lift")"
+    for arch in arm64 x86_64; do
+        [[ " $arches " == *" $arch "* ]] || { echo "Missing $arch in $f" >&2; exit 1; }
+    done
+done
+"$build/Host" "$PWD/dist" "$PWD/.build/qa"
+"dist/Reverse Lift.app/Contents/MacOS/Reverse Lift" --smoke "$PWD/.build/qa"
+echo "Reverse Lift passed"
+

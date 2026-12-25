@@ -1,0 +1,122 @@
+[
+  {
+    "project": "Warp12",
+    "name": "Warp 12",
+    "id": "local.flightdeck.warp12.vst3",
+    "cid": "A3802CE17F4A4D35B41150E876025812",
+    "description": "One knob for filter sweeps, echoes and a clean drop. Appears under Flight Deck.",
+    "version": "1.2.0",
+    "vendor": "Flight Deck",
+    "folder": "",
+    "image": "Warp12.png",
+    "try": "Climb"
+  },
+  {
+    "project": "KickLoom",
+    "name": "Kick Loom",
+    "id": "local.iteration.kickloom.vst3",
+    "cid": "92DD93892EE846A795DCB1B59143EA35",
+    "description": "Keep the attack of a kick and tune a new tail. Export the result as a WAV.",
+    "version": "1.2.0",
+    "vendor": "Iteration",
+    "folder": "Iteration",
+    "image": "Editor.png",
+    "try": "House Knock"
+  },
+  {
+    "project": "CurvePilot",
+    "name": "Curve Pilot",
+    "id": "local.iteration.curvepilot.vst3",
+    "cid": "A796D84F6798473EA35739DBFAA10420",
+    "description": "Draw synchronized volume, filter, pan and stutter curves.",
+    "version": "1.2.0",
+    "vendor": "Iteration",
+    "folder": "Iteration",
+    "image": "Editor.png",
+    "try": "Sixteenth Roll"
+  },
+  {
+    "project": "EchoRelay",
+    "name": "Echo Relay",
+    "id": "local.iteration.echorelay.vst3",
+    "cid": "5CDBC521404D487F8C45C0A3CFE6959C",
+    "description": "Pitch, accelerate and capture your own delay throws.",
+    "version": "1.2.0",
+    "vendor": "Iteration",
+    "folder": "Iteration",
+    "image": "Editor.png",
+    "try": "Stairway Throw"
+  },
+  {
+    "project": "ReverseLift",
+    "name": "Reverse Lift",
+    "id": "local.iteration.reverselift.vst3",
+    "cid": "942CC510E6E041F9B27539D42CB208F6",
+    "description": "Make a reverse reverb swell from a word, hit or chord.",
+    "version": "1.2.0",
+    "vendor": "Iteration",
+    "folder": "Iteration",
+    "image": "Editor.png",
+    "try": "Vocal Bloom"
+  },
+  {
+    "project": "CloudRise",
+    "name": "Cloud Rise",
+    "id": "local.iteration.cloudrise.vst3",
+    "cid": "19378791AE2B4DDBA0DEDB271BA2A89A",
+    "description": "Wash a sound into a transition and choose how the tail returns.",
+    "version": "1.2.0",
+    "vendor": "Iteration",
+    "folder": "Iteration",
+    "image": "Editor.png",
+    "try": "Four Bar Launch"
+  },
+  {
+    "project": "GrainOrbit",
+    "name": "Grain Orbit",
+    "id": "local.iteration.grainorbit.vst3",
+    "cid": "72AB265043E44ABA9394B15D244B9BC9",
+    "description": "Freeze, scatter and pitch small pieces of incoming audio.",
+    "version": "1.2.0",
+    "vendor": "Iteration",
+    "folder": "Iteration",
+    "image": "Editor.png",
+    "try": "Moon Dust"
+  },
+  {
+    "project": "TapeBloom",
+    "name": "Tape Bloom",
+    "id": "local.iteration.tapebloom.vst3",
+    "cid": "DD22143B889A4C5BBA6547A0FD2C0006",
+    "description": "Add pitch drift, hiss and saturation with six independent sections.",
+    "version": "1.2.0",
+    "vendor": "Iteration",
+    "folder": "Iteration",
+    "image": "Editor.png",
+    "try": "Lost Cassette"
+  },
+  {
+    "project": "VelvetHall",
+    "name": "Velvet Hall",
+    "id": "local.iteration.velvethall.vst3",
+    "cid": "16E776BFF602470DA55E26E6B0AADA7F",
+    "description": "Shape the space around a sound with a modulated reverb.",
+    "version": "1.2.0",
+    "vendor": "Iteration",
+    "folder": "Iteration",
+    "image": "Editor.png",
+    "try": "Cathedral Air"
+  },
+  {
+    "project": "StereoSpan",
+    "name": "Stereo Span",
+    "id": "local.iteration.stereospan.vst3",
+    "cid": "755AFC9680394286BF8DB07532F47145",
+    "description": "Set the width of three bands and control the bottom end separately.",
+    "version": "1.2.0",
+    "vendor": "Iteration",
+    "folder": "Iteration",
+    "image": "Editor.png",
+    "try": "Open Horizon"
+  }
+]

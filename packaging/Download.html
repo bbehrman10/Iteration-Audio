@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Iteration Audio · Free Mac plug-ins</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--paper:#f7f6f0;--ink:#171917;--muted:#50534e;--rule:#c9c9be;--orange:#ff582d;--green:#125f48}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.46 -apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif}
+main{max-width:1260px;padding:0 clamp(20px,5vw,66px) 44px;margin:auto}
+header,footer,.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--rule);padding:24px 0}
+.bar{border:0;padding:0 0 16px}
+.logo{font-size:25px;letter-spacing:-1.4px;font-weight:800;display:inline-flex;align-items:center;gap:13px}
+.logo i{width:7px;height:22px;display:block;transform:skewX(-24deg);background:var(--ink);box-shadow:10px 0 var(--ink),20px 0 var(--orange);margin:0 17px 0 6px}
+small,header span,.bar,footer{font:600 12px/1.45 'SFMono-Regular',Menlo,monospace;letter-spacing:.021em}
+a{color:inherit;text-underline-offset:4px}a:hover{color:var(--green)}a:focus-visible{outline:3px solid #076bca;outline-offset:5px}
+.hero{padding:clamp(38px,6vw,80px) 0;display:grid;grid-template-columns:1fr minmax(300px,.64fr);gap:32px;align-items:end}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(53px,7.5vw,106px);letter-spacing:-.071em;line-height:.94;font-weight:780}
+.hero p{margin:12px 0 20px;font-size:18px;letter-spacing:-.02em;max-width:34ch}
+.buy{display:inline-flex;align-items:center;justify-content:space-between;gap:26px;font-weight:720;text-decoration:none;background:var(--orange);color:#141411;padding:16px 20px;border-radius:5px;box-shadow:0 3px 0 #b73819;letter-spacing:-.025em;max-width:100%}
+.buy:hover{background:#ff6943;color:#121212}.buy:active{transform:translateY(2px);box-shadow:none}
+.hint{display:block;margin-top:14px;color:var(--muted);max-width:55ch;font-family:inherit;font-weight:500;font-size:14px}
+#install{border-radius:9px;background:#202420;color:#fffef7;padding:30px;scroll-margin:24px;margin:0 0 52px}
+#install h2{letter-spacing:-.052em;font-size:clamp(27px,3vw,40px);line-height:1.12}
+ol{padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:30px;list-style:none;margin:24px 0 0;counter-reset:step}
+li{counter-increment:step;border-top:1px solid #535953;padding-top:14px;font-size:16px}
+li:before{content:"0" counter(step);display:block;color:#92e3bc;font:600 14px Menlo,monospace;margin-bottom:9px}
+.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 22px}
+article{min-width:0}
+img{width:100%;aspect-ratio:1.64;display:block;object-fit:contain;background:#e6e5dd;padding:clamp(12px,1.9vw,26px);border-radius:8px}
+article div{padding:18px 3px 0}
+article p{margin:6px 0;color:var(--muted);font-size:16px}
+article h2{font-size:28px;letter-spacing:-.045em;line-height:1.12}
+article small{color:var(--green);font-size:13px}
+footer{border-top:1px solid var(--rule);border-bottom:none;margin-top:56px}
+@media(max-width:760px){.hero,ol,.gallery{grid-template-columns:1fr}.hero{gap:8px}#install{padding:22px;margin-bottom:34px}ol{gap:19px}.logo{font-size:22px}header span{font-size:11px}.buy{gap:15px;padding:14px 16px}.bar{font-size:11px}article h2{font-size:26px}img{padding:14px}}
+</style>
+</head>
+<body>
+<main id="top">
+<header><div class="logo"><i aria-hidden="true"></i>iteration audio</div><span>VST3 &nbsp; / &nbsp; {{VERSION}}</span></header>
+<section class="hero">
+<h1>{{COUNT}} plug-ins.<br>All free.</h1>
+<div><p>Turn a word into a swell, draw a rhythm or build a kick from a single hit. No trials, accounts or upsells.</p>
+{{DOWNLOAD}}
+<small class="hint">{{STATUS}}</small></div>
+</section>
+<section id="install">
+<h2>One installer. Pick what you want.</h2>
+<ol><li>Save your session and close your music apps. Open <b>Iteration-Mac.pkg</b> from the release assets.</li>
+<li>Install all {{COUNT}} for your Mac account, or choose <b>Customize</b> to select individual plug-ins.</li>
+<li>Open your music app and search by name. In Live, most appear under <b>Iteration</b>. Find Warp 12 under <b>Flight Deck</b>.</li></ol>
+</section>
+<div class="bar"><span>THE COLLECTION &nbsp; / &nbsp; {{COUNT}}</span><span>macOS 13+ &nbsp; · &nbsp; Apple silicon + Intel</span></div>
+<section class="gallery" aria-label="Plug-ins">{{ITEMS}}</section>
+<footer><a href="#top">Back to top ↑</a>{{GUIDE}}</footer>
+</main>
+</body>
+</html>

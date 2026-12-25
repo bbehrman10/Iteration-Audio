@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "https://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+    <key>CFBundleDevelopmentRegion</key><string>en</string>
+    <key>CFBundleName</key><string>Curve Pilot</string>
+    <key>CFBundleDisplayName</key><string>Curve Pilot</string>
+    <key>CFBundleExecutable</key><string>Curve Pilot</string>
+    <key>CFBundleIdentifier</key><string>local.iteration.curvepilot.au</string>
+    <key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+    <key>CFBundleShortVersionString</key><string>1.2.0</string>
+    <key>CFBundleVersion</key><string>1.2.0</string>
+    <key>CFBundlePackageType</key><string>BNDL</string>
+    <key>CFBundleSignature</key><string>Cp17</string>
+    <key>NSHighResolutionCapable</key><true/>
+    <key>LSMinimumSystemVersion</key><string>13.0</string>
+    <key>AudioComponents</key><array><dict>
+        <key>description</key><string>Curve Pilot Rhythmic modulation</string>
+        <key>name</key><string>Iteration: Curve Pilot</string>
+        <key>type</key><string>aufx</string>
+        <key>subtype</key><string>Cp17</string>
+        <key>manufacturer</key><string>Itrn</string>
+        <key>factoryFunction</key><string>CurvePilotEffectFactory</string>
+        <key>version</key><integer>66048</integer>
+        <key>sandboxSafe</key><true/>
+        <key>tags</key><array><string>Effects</string><string>Rhythmic modulation</string></array>
+    </dict></array>
+</dict></plist>
