@@ -102,7 +102,8 @@ def check_output(pkg,expected,developer=False):
         result=run('pkgutil','--check-signature',pkg)
         check(b'Developer ID Installer:' in result, 'Installer signature missing')
 
-def assemble(folder,app_sign=None,pkg_sign=None):
+def assemble(folder,app_sign=None,pkg_sign=None,beta=False):
+    check(not (beta and (app_sign or pkg_sign)), "Choose the unsigned beta or provide signing identities")
     check(bool(app_sign)==bool(pkg_sign),'Pass both signing identities or neither')
     folder.mkdir(exist_ok=True,parents=True)
     with tempfile.TemporaryDirectory(dir=folder,prefix='.iteration-') as tmp:
@@ -113,7 +114,8 @@ def assemble(folder,app_sign=None,pkg_sign=None):
         for name in ['Welcome.html','Finish.html']:
             html=(ART/'en.lproj'/name).read_text().replace('{{COUNT}}',str(len(DATA)))
             if not app_sign and name=='Welcome.html':
-                html=html.replace('<body>','<body><p><b>Local test build. Developer ID signing and notarization are pending.</b></p>')
+                label='Unsigned beta' if beta else 'Local test build'
+                html=html.replace('<body>','<body><p><b>'+label+'. Developer ID signing and notarization are pending.</b></p>')
             (resources/name).write_text(html)
         for item in DATA:
             tag=item['project']
@@ -151,13 +153,15 @@ def assemble(folder,app_sign=None,pkg_sign=None):
         os.replace(result,final)
         (folder/'SHA256SUMS.txt').write_text(digest(final)+'  '+NAME+'\n')
         print('Verified',len(DATA),'payloads, paths, plug-in IDs, signatures and both architectures.')
-        print(str(final),'needs notarization' if app_sign else 'local testing only, unsigned installer')
+        print(str(final),'needs notarization' if app_sign else ('unsigned beta' if beta else 'local testing only, unsigned installer'))
         return final
 
 if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--application',help='Developer ID Application signing identity')
     parser.add_argument('--installer',help='Developer ID Installer signing identity')
+    parser.add_argument('--unsigned-beta',action='store_true',help='Build an explicitly labeled unsigned beta in out/beta')
     args=parser.parse_args()
-    assemble(ROOT/'out'/('signed' if args.installer else 'local'),args.application,args.installer)
+    destination='beta' if args.unsigned_beta else ('signed' if args.installer else 'local')
+    assemble(ROOT/'out'/destination,args.application,args.installer,args.unsigned_beta)
 

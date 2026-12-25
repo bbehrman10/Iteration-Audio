@@ -9,6 +9,10 @@ Use a single downloadable file named **Iteration-Mac.pkg**. Keep the collection 
 3. Review the editor screenshots and instructions. Confirm each proposed first preset exists. Test a saved session made with the prior version. Check the release notes for any changes in compatibility.
 4. Test the unsigned installer locally. Check selected and default components, update behavior and the user VST3 folder. Leave the development installer in `out/local`.
 
+## Preview builds
+
+The current preview is clearly labeled as an unsigned beta. After building and testing all projects, `python3 Scripts/package.py --unsigned-beta` writes a separate package to `out/beta`. Run `python3 Scripts/test-installer.py out/beta/Iteration-Mac.pkg` and verify its SHA-256. Keep the warning next to every beta download. For a stable release, use the signed workflow below.
+
 ## Sign and verify
 
 For public distribution obtain your own Developer ID Application and Developer ID Installer identities. Use a Mac that can access both through Keychain. Set the shell variables below to their full names. Omit private keys and credentials from the project.
@@ -46,6 +50,6 @@ Attach **Iteration-Mac.pkg** and **SHA256SUMS.txt** as assets on the stable GitH
 
 After the first stable release exists, put its actual GitHub owner and repo, separated by a single slash, in `packaging/repository.txt`. Run `python3 Scripts/catalog.py update` and `python3 Scripts/catalog.py check` from the root. Confirm the download works in a signed-out browser before including it in the announcement.
 
-The generated README and gallery use [GitHub’s latest-release download format](https://docs.github.com/en/repositories/releasing-projects-on-github/linking-to-releases). Before the repository is configured they link to local installation guidance. No script in this checkout uploads a release or creates a repository.
+The generated README and gallery use [GitHub’s latest-release download format](https://docs.github.com/en/repositories/releasing-projects-on-github/linking-to-releases). Until a stable release is configured, they point to the labeled beta at iteration.wtf. No script in this checkout uploads a release or creates a repository.
 
 [Collection](../README.md)

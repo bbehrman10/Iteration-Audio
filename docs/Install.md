@@ -4,7 +4,9 @@ Use a VST3 host on **macOS 13 or later**, on Apple silicon or Intel. Installatio
 
 ## One installer for the collection
 
-**The Mac download is pending signing and notarization.** Once available, the download button on [Iteration Audio](https://iteration.wtf/install/) will give you **Iteration-Mac.pkg**. The GitHub source archive is for developers. [Listen to all ten effects](https://iteration.wtf/audio/) in your browser.
+[Download for Mac](https://iteration.wtf/downloads/Iteration-Mac.pkg) · [Installation guide](https://iteration.wtf/install/) · [Listen to the collection](https://iteration.wtf/audio/)
+
+**Unsigned beta.** The package hasn’t been signed with Developer ID or notarized by Apple. If macOS blocks it, leave your security settings on and wait for the signed version. The GitHub source archive is for developers.
 
 1. Save your current song and quit the apps that use your plug-ins.
 2. Open **Iteration-Mac.pkg** in Finder. Click **Continue**. To install only some effects, choose **Customize** and leave the ones you want checked.

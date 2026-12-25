@@ -70,6 +70,7 @@ def release_url(slug):
           'Expected a GitHub owner and repo in packaging/repository.txt')
     return 'https://github.com/'+slug+'/releases/latest/download/'+NAME
 
+BETA_URL='https://iteration.wtf/downloads/Iteration-Mac.pkg'
 config=ART/'repository.txt'
 DOWNLOAD=release_url(config.read_text().strip() if config.exists() else '')
 
@@ -81,11 +82,11 @@ def insert(text, tag, body):
     return text.split(start)[0]+start+'\n\n'+body+'\n\n'+end+text.split(end,1)[1]
 
 def readme(source, rows, link=DOWNLOAD):
-    body='## The '+str(len(rows))+' plug-ins\n\n'+md_table(rows)
+    body='## The collection · '+str(len(rows))+' plug-ins\n\n'+md_table(rows)
     if link:
         action='**[Download for Mac · '+NAME+']('+link+')**'
     else:
-        action='**Mac download pending.** One installer will let you choose all the plug-ins or just the ones you want. [How installation works](docs/Install.md)'
+        action='**[Download for Mac]('+BETA_URL+')** · Unsigned beta · [Installation guide](https://iteration.wtf/install/)\n\nChoose all the effects or just your favorites. macOS may block this beta until Apple signing and notarization are complete.'
     return insert(insert(source,'catalog',body),'release',action)
 
 def editors(rows):
@@ -120,9 +121,10 @@ def index_page(rows, local=False, link=DOWNLOAD):
     elif link:
         button='Download for Mac'
     else:
-        link='#install'
-        button='How to install'
-        status='Mac installer in local testing. Look for it in Releases once available.'
+        link=BETA_URL
+        button='Download for Mac'
+        status='Unsigned beta. macOS may block this installer.'
+        template=template.replace(' from the release assets','')
     action='<a class="buy" href="'+escape(link)+'"'+(' download' if local else '')+'>'+button+' <span aria-hidden="true">↓</span></a>'
     parts={'COUNT':str(len(rows)),'VERSION':VERSION,'ITEMS':'\n'.join(cards),'DOWNLOAD':action,'GUIDE':guide,'STATUS':status}
     for key,value in parts.items():

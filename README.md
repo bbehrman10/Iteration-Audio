@@ -4,7 +4,9 @@ Free VST3 plug-ins for **macOS 13 and later**. Apple silicon and Intel. No accou
 
 <!-- release:start -->
 
-**Mac download pending.** One installer will let you choose all the plug-ins or just the ones you want. [How installation works](docs/Install.md)
+**[Download for Mac](https://iteration.wtf/downloads/Iteration-Mac.pkg)** · Unsigned beta · [Installation guide](https://iteration.wtf/install/)
+
+Choose all the effects or just your favorites. macOS may block this beta until Apple signing and notarization are complete.
 
 <!-- release:end -->
 
@@ -14,7 +16,7 @@ Build a transition, tune a one-shot or turn a word into a reverse reverb swell. 
 
 <!-- catalog:start -->
 
-## The 10 plug-ins
+## The collection · 10 plug-ins
 
 | Plug-in | What it does | First preset |
 | --- | --- | --- |
