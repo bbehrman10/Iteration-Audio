@@ -11,7 +11,7 @@ Use a single downloadable file named **Iteration-Mac.pkg**. Keep the collection 
 
 ## Preview builds
 
-The current preview is clearly labeled as an unsigned beta. After building and testing all projects, `python3 Scripts/package.py --unsigned-beta` writes a separate package to `out/beta`. Run `python3 Scripts/test-installer.py out/beta/Iteration-Mac.pkg` and verify its SHA-256. Keep the warning next to every beta download. For a stable release, use the signed workflow below.
+Keep unsigned builds separate from the public installer. After building and testing all projects, `python3 Scripts/package.py --unsigned-beta` writes a separate package to `out/beta`. Run `python3 Scripts/test-installer.py out/beta/Iteration-Mac.pkg` and verify its SHA-256. Keep the warning next to every beta download. For a stable release, use the signed workflow below.
 
 ## Sign and verify
 
@@ -46,10 +46,10 @@ Download and test the stapled file on another Mac with normal security settings.
 
 ## Publish the release
 
-Attach **Iteration-Mac.pkg** and **SHA256SUMS.txt** as assets on the stable GitHub release. Explain the Mac and VST3 requirements, what changed and how to install. Check that the downloaded installer matches the published digest.
+The collection links to [iteration.wtf](https://iteration.wtf/). Keep the direct download URL stable. Publish the verified `Iteration-Mac.pkg` and its final `SHA256SUMS.txt` together in the site’s `downloads/` directory. Update the site’s version label, download size and local file checker with the new package size and SHA-256 digest. Refresh cache keys on the download links.
 
-After the first stable release exists, put its actual GitHub owner and repo, separated by a single slash, in `packaging/repository.txt`. Run `python3 Scripts/catalog.py update` and `python3 Scripts/catalog.py check` from the root. Confirm the download works in a signed-out browser before including it in the announcement.
+Run `python3 Scripts/catalog.py update`, `python3 Scripts/catalog.py check` and `python3 Scripts/test-catalog.py` in the source repository. Keep certificates, signing requests, notarization credentials, and build output out of this repository.
 
-The generated README and gallery use [GitHub’s latest-release download format](https://docs.github.com/en/repositories/releasing-projects-on-github/linking-to-releases). Until a stable release is configured, they point to the labeled beta at iteration.wtf. No script in this checkout uploads a release or creates a repository.
+Download the public copy in a fresh browser and repeat `Scripts/verify-release.py` on the retrieved files. Check the site’s file checker against both the new package and an older copy. Confirm the installation guide and audio demos still load.
 
 [Collection](../README.md)

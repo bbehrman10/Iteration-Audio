@@ -6,7 +6,7 @@ Use a VST3 host on **macOS 13 or later**, on Apple silicon or Intel. Installatio
 
 [Download for Mac](https://iteration.wtf/downloads/Iteration-Mac.pkg) · [Installation guide](https://iteration.wtf/install/) · [Listen to the collection](https://iteration.wtf/audio/)
 
-**Unsigned beta.** The package hasn’t been signed with Developer ID or notarized by Apple. If macOS blocks it, leave your security settings on and wait for the signed version. The GitHub source archive is for developers.
+The installer is signed with Apple Developer ID and notarized by Apple. If you downloaded the earlier beta, get a fresh copy. Both files have the same name. [Check the file in your browser](https://iteration.wtf/install/#blocked) before opening it. Your file stays on your Mac.
 
 1. Save your current song and quit the apps that use your plug-ins.
 2. Open **Iteration-Mac.pkg** in Finder. Click **Continue**. To install only some effects, choose **Customize** and leave the ones you want checked.
@@ -20,7 +20,7 @@ You can run the installer again to add effects. Deselecting a previously install
 - Open **Live → Settings → Plug-Ins**. Turn on **Use VST3 Plug-In System Folders** and click **Rescan**. Wait for Live to finish and search the full **Plug-Ins** category again. See [Ableton’s Mac plug-in guide](https://help.ableton.com/hc/en-us/articles/209068929-Using-AU-and-VST-plug-ins-on-macOS).
 - Check the locations below in Finder. Avoid keeping duplicate copies in multiple plug-in folders.
 - After updating a plug-in while it was in use, save and restart your music app to load the new copy.
-- If the installer is missing, damaged or flagged by macOS, check the release page and publisher. Leave macOS security settings enabled. For an official download you can compare its checksum with `SHA256SUMS.txt` in the same release.
+- If macOS reports a damaged or unverifiable file, stop and check the download at [iteration.wtf](https://iteration.wtf/install/). Leave macOS security settings enabled. For an official download you can compare its checksum with `SHA256SUMS.txt` in the same release.
 - This installer targets VST3. A host that only loads Audio Units needs a separate compatible build.
 
 ## Find or remove a plug-in

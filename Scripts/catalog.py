@@ -71,9 +71,9 @@ def release_url(slug):
           'Expected a GitHub owner and repo in packaging/repository.txt')
     return 'https://github.com/'+slug+'/releases/latest/download/'+NAME
 
-BETA_URL='https://iteration.wtf/downloads/Iteration-Mac.pkg'
+SITE_PACKAGE='https://iteration.wtf/downloads/'+NAME
 config=ART/'repository.txt'
-DOWNLOAD=release_url(config.read_text().strip() if config.exists() else '')
+DOWNLOAD=release_url(config.read_text().strip()) if config.exists() else SITE_PACKAGE
 
 def insert(text, tag, body):
     start='<!-- '+tag+':start -->'
@@ -84,10 +84,12 @@ def insert(text, tag, body):
 
 def readme(source, rows, link=DOWNLOAD):
     body='## The collection · '+str(len(rows))+' plug-ins\n\n'+md_table(rows)
-    if link:
+    if link == SITE_PACKAGE:
+        action='**[Download for Mac]('+SITE_PACKAGE+')** · Signed and notarized · [Installation guide](https://iteration.wtf/install/)\n\nInstall the whole collection or pick individual effects with Customize.'
+    elif link:
         action='**[Download for Mac · '+NAME+']('+link+')**'
     else:
-        action='**[Download for Mac]('+BETA_URL+')** · Unsigned beta · [Installation guide](https://iteration.wtf/install/)\n\nChoose all the effects or just your favorites. macOS may block this beta until Apple signing and notarization are complete.'
+        action='[Installation guide](https://iteration.wtf/install/)'
     return insert(insert(source,'catalog',body),'release',action)
 
 def editors(rows):
@@ -121,10 +123,12 @@ def index_page(rows, local=False, link=DOWNLOAD):
         template=template.replace(' from the release assets','')
     elif link:
         button='Download for Mac'
+        if link == SITE_PACKAGE:
+            status='Signed and notarized · macOS 13+ · Apple silicon and Intel'
+            template=template.replace(' from the release assets','')
     else:
-        link=BETA_URL
-        button='Download for Mac'
-        status='Unsigned beta. macOS may block this installer.'
+        link='https://iteration.wtf/install/'
+        button='Installation guide'
         template=template.replace(' from the release assets','')
     action='<a class="buy" href="'+escape(link)+'"'+(' download' if local else '')+'>'+button+' <span aria-hidden="true">↓</span></a>'
     parts={'COUNT':str(len(rows)),'VERSION':VERSION,'ITEMS':'\n'.join(cards),'DOWNLOAD':action,'GUIDE':guide,'STATUS':status}

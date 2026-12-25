@@ -40,6 +40,12 @@ def exercise(base):
     check(dist.findall('pkg-ref')[-1].get('version')==item['version'],'Collection version leaked into component')
     check(editors(rows).count('Example Future editor')==1,'Missing GitHub screenshot')
     source=(ROOT/'README.md').read_text()
+    site='https://iteration.wtf/downloads/Iteration-Mac.pkg'
+    site_docs=readme(source,rows,site)
+    site_gallery=index_page(rows,link=site)
+    check(']('+site+')' in site_docs and 'href="'+site+'"' in site_gallery,'Site download missing')
+    check('Unsigned beta' not in site_docs+site_gallery,'Stale beta notice')
+    check('release assets' not in site_gallery,'Incorrect download instructions')
     for url in ['', release_url('example/Iteration-Audio')]:
         mock=readme(source,rows,url)
         gallery=index_page(rows,link=url)

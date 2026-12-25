@@ -4,9 +4,9 @@ Free VST3 plug-ins for **macOS 13 and later**. Apple silicon and Intel. No accou
 
 <!-- release:start -->
 
-**[Download for Mac](https://iteration.wtf/downloads/Iteration-Mac.pkg)** · Unsigned beta · [Installation guide](https://iteration.wtf/install/)
+**[Download for Mac](https://iteration.wtf/downloads/Iteration-Mac.pkg)** · Signed and notarized · [Installation guide](https://iteration.wtf/install/)
 
-Choose all the effects or just your favorites. macOS may block this beta until Apple signing and notarization are complete.
+Install the whole collection or pick individual effects with Customize.
 
 <!-- release:end -->
 
